@@ -3,7 +3,7 @@
 
 package:
   name: r-mixlm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c811fd2db82f03500383fddd1a4092e9a2f341b8a910fc1cffefcfc7cad0362e
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
